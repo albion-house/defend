@@ -25,6 +25,9 @@ const routes = [
     <meta name="description" content={description} />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
+    <link rel="icon" type="image/png" sizes="32x32" href={hrefWithBase("/favicon-32.png")} />
+    <link rel="apple-touch-icon" sizes="180x180" href={hrefWithBase("/apple-touch-icon.png")} />
+    <link rel="manifest" href={hrefWithBase("/manifest.json")} />
   </head>
   <body>
     <div class:list={["site-shell", shellClass]}>
